@@ -1,5 +1,7 @@
+import os
+import requests
 from pathlib import Path
-from projects.agentic_document_rag.app.retrieval import get_rag_engine
+from app.retrieval import get_rag_engine
 from langchain_core.tools import tool
 
 
@@ -64,3 +66,45 @@ def retrieve_document_context(query: str, file_name: str) -> str:
 
     documents = engine.retrieve(query, file_path)
     return engine.format_documents(documents)
+
+
+@tool
+def get_stock_quote(symbol: str) -> dict:
+    """Get the latest stock quote for a ticker symbol such as NVDA or AAPL."""
+    ALPHA_VANTAGE_URL = "https://www.alphavantage.co/query"
+    symbol = symbol.strip().upper()
+
+    if not symbol or not symbol.isalpha() or len(symbol) > 10:
+        raise ValueError("Provide a valid stock ticker symbol.")
+
+    api_key = os.getenv("ALPHA_ADVANTAGE_STOCK_API")
+    if not api_key:
+        raise RuntimeError("ALPHA_ADVANTAGE_STOCK_API is not configured.")
+
+    response = requests.get(
+        ALPHA_VANTAGE_URL,
+        params={
+            "function": "GLOBAL_QUOTE",
+            "symbol": symbol,
+            "apikey": api_key,
+        },
+        timeout=30,
+    )
+    response.raise_for_status()
+
+    data = response.json()
+
+    if "Error Message" in data or "Note" in data:
+        raise RuntimeError(data.get("Error Message") or data["Note"])
+
+    quote = data.get("Global Quote")
+    if not quote:
+        raise RuntimeError(f"No quote data returned for {symbol}.")
+
+    return {
+        "symbol": quote.get("01. symbol", symbol),
+        "price": quote.get("05. price"),
+        "change": quote.get("09. change"),
+        "change_percent": quote.get("10. change percent"),
+        "latest_trading_day": quote.get("07. latest trading day"),
+    }

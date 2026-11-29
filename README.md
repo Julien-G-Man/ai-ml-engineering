@@ -1,85 +1,102 @@
 # AI/ML Engineering Journey
 
-A structured, hands-on personal curriculum through **AI and Machine Learning Engineering** - from machine learning foundations and neural networks to transformers, foundation models, applied AI systems, and production deployment.
+A structured, hands-on engineering journey into **Artificial Intelligence, Machine Learning, Deep Learning, and Agentic Systems**.
 
-This repository originally focused mainly on the **applied AI layer**: LLM APIs, embeddings, RAG, agents, MCP, orchestration, and deployment.
+This repository serves as a central hub for my learning, experiments, implementations, and engineering projects across the AI stack, from understanding the mathematical foundations of machine learning to architecting and deploying intelligent systems.
 
-That stage was largely completed through the **[DataCamp Associate AI Engineer for Developers](https://app.datacamp.com/learn/career-tracks/associate-ai-engineer-for-developers)** track, alongside additional hands-on work and projects.
+The journey explores two complementary areas:
 
-The direction has now shifted a bit
+- **AI/ML Engineering:** Machine learning foundations, neural networks, deep learning, transformers, foundation models, model training, and inference.
+- **Agentic Engineering:** Building intelligent systems through agent architectures, knowledge retrieval, memory, orchestration, and production infrastructure.
 
-The goal is to build stronger foundations in:
-
-```text
-Machine Learning
-    ↓
-Neural Networks
-    ↓
-Deep Learning
-    ↓
-Transformers
-    ↓
-Foundation Models
-    ↓
-Applied AI
-    ↓
-ML Systems
-```
-
-The objective is to understand not only how to build with AI systems, but also the models, mathematics, training, fine-tuning, evaluation, and infrastructure underneath them.
+The objective is to develop the ability to understand, design, implement, and architect complete AI systems.
 
 ---
 
-## Curriculum
+## Learning Tracks
 
-| Phase | Focus                                                                 | Main Resources                                                                                                                                                               |
-| ----- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 0     | Mathematics for ML                                                    | [Mathematics for Machine Learning and Data Science — DeepLearning.AI](https://www.deeplearning.ai/specializations/mathematics-for-machine-learning-and-data-science/)        |
-| 1     | Classical Machine Learning, scikit-learn, model evaluation            | [Machine Learning Specialization — Andrew Ng](https://www.coursera.org/specializations/machine-learning-introduction)                                                        |
-| 2     | Neural networks, backpropagation, autograd, fundamentals from scratch | [Neural Networks: Zero to Hero — Andrej Karpathy](https://karpathy.ai/zero-to-hero.html)                                                                                     |
-| 3     | Deep Learning and PyTorch                                             | [Deep Learning Specialization — DeepLearning.AI](https://www.deeplearning.ai/specializations/deep-learning/) · [fast.ai](https://course.fast.ai/)                            |
-| 4     | Transformers, tokenization, embeddings, attention                     | Karpathy material · [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1)                                                                            |
-| 5     | Open-source models, fine-tuning, LoRA/QLoRA, quantization, evaluation | [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1)                                                                                                |
-| 6     | Applied AI: RAG, agents, tool calling, MCP, orchestration             | DataCamp Associate AI Engineer for Developers · DeepLearning.AI · Cohere LLM University · LangChain Academy                                                                  |
-| 7     | ML systems, serving, MLOps, deployment, monitoring                    | [Made With ML](https://madewithml.com/) · [Full Stack Deep Learning](https://fullstackdeeplearning.com/) · [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) |
-| 8     | Computer Vision and Edge AI                                           | [Stanford CS231n](https://cs231n.stanford.edu/) and related resources                                                                                                        |
+### 1. AI/ML Engineering
+
+```text
+Mathematics for ML
+       ↓
+Classical Machine Learning
+       ↓
+Neural Networks
+       ↓
+Deep Learning
+       ↓
+Transformers
+       ↓
+Foundation Models
+       ↓
+Model Training & Fine-tuning
+       ↓
+Inference & ML Systems
+```
+
+### 2. Agentic Engineering
+
+Exploring the engineering of autonomous AI systems, from agent architectures and knowledge engineering to distributed multi-agent systems and production infrastructure.
+
+This is pursued through a dedicated **2-Month Intensive Production Curriculum**.
+
+See the [Agentic Engineering repository](https://github.com/Julien-G-Man/agentic-engineering) for the curriculum, technical implementations, experiments, and projects.
 
 ---
 
 ## Learning Approach
 
-For important concepts, the goal is to move through four levels:
+Learning is organized around engineering capabilities rather than simply accumulating technologies or completing courses.
 
-**understand → implement → use → integrate**
+Three complementary approaches guide the work:
 
-That means understanding the theory, implementing simplified versions where useful, using production frameworks such as scikit-learn and PyTorch, and finally integrating models into real backend and AI systems.
+**1. Problem-Driven Engineering**
+
+Identify meaningful problems, investigate existing solutions, select appropriate technologies, and build systems that address actual requirements.
+
+**2. First-Principles Engineering**
+
+Reconstruct important technologies and algorithms to understand their internal mechanisms.
+
+Examples include implementing neural networks, automatic differentiation, vector search, and transformer architectures from scratch.
+
+**3. Exploratory Engineering**
+
+Experiment with emerging technologies, investigate new architectures, combine different capabilities, and explore possibilities through hands-on implementations.
+
+The general engineering cycle:
+
+```text
+Discover / Explore
+        ↓
+Research & Understand
+        ↓
+Design & Architect
+        ↓
+Learn What's Necessary
+        ↓
+Implement & Experiment
+        ↓
+Test & Evaluate
+        ↓
+Integrate & Improve
+```
+
+The emphasis is on moving beyond theoretical familiarity to practical implementation, technical understanding, and engineering judgment.
 
 ---
 
-## Stack
+## Related Projects & Experiments
 
-Python · NumPy · Pandas · scikit-learn · PyTorch · Hugging Face · OpenAI · Anthropic · FastAPI · PostgreSQL · Redis · Docker · MLflow · DVC · LangChain · LangGraph
+### [NanoNet](https://github.com/Julien-G-Man/nanonet)
 
----
+A lightweight neural network framework implemented from scratch using NumPy, exploring tensor operations, automatic differentiation, computational graphs, backpropagation, and neural network training.
 
-## Related Work
+### [Agentic Engineering](https://github.com/Julien-G-Man/agentic-engineering)
 
-Check out [NanoNet](https://github.com/Julien-G-Man/nanonet), a tiny neural net implemented from scratch using only Numpy. 
+A dedicated engineering curriculum focused on designing, building, and deploying production-oriented agentic AI systems.
 
-I also participated in a structured **10-Day AI/ML Engineering and Agentic Systems Sprint with NGOT Giants**, with hands-on project work.
+### [10-Day AI/ML and Agentic Systems Sprint](https://github.com/Julien-G-Man/10-Day-AI-ML-and-Agentic-Systems-Sprint)
 
-See [10-Day AI/ML and Agentic Systems Sprint](https://github.com/Julien-G-Man/10-Day-AI-ML-and-Agentic-Systems-Sprint).
-
----
-
-## Documentation
-
-I document concepts, implementations, experiments, and lessons throughout the repository for my own learning and for anyone who may find the material useful later.
-
----
-
-## Status
-
-🚧 **In progress**
-
-Started: **April 2026**
+A structured engineering sprint undertaken with nGOT Giants, involving hands-on exploration and implementation of AI/ML and agentic systems concepts.

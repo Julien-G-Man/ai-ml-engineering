@@ -5,7 +5,7 @@ from typing import Any
 from pathlib import Path
 from dotenv import load_dotenv
 from app.prompts import AGENT_SYSTEM_PROMPT
-from app.tools import (calculate, financial_report, 
+from app.tools import (calculate, financial_report, get_stock_quote, 
     check_available_files, retrieve_document_context)
 from langchain.agents import create_agent
 from langchain_openai import ChatOpenAI
@@ -33,7 +33,7 @@ class Agent:
             api_key=OPENAI_API_KEY,
         )
         self.tools = [retrieve_document_context, calculate,
-            check_available_files, financial_report, 
+            check_available_files, financial_report, get_stock_quote
         ]
 
         self.agent = create_agent(
