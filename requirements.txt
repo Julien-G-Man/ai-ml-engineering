@@ -5,6 +5,8 @@ pandas
 pypdf
 scikit-learn
 matplotlib
+seaborn
+ipykernel
 
 # Model providers
 openai
